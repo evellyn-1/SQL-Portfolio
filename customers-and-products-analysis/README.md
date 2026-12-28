@@ -60,9 +60,11 @@ Umsatz. So stehen oben die Produkte, bei denen Nachbestellen am meisten bringt.
   Produkten den höchsten Umsatz und ist damit die wichtigste Nachbestellung,
   gefolgt vom *1928 Mercedes-Benz SSK* und der *1997 BMW F650 ST*. Die
   Produktlinien Motorcycles und Vintage Cars kommen in der Liste am häufigsten vor.
-- **Kundenverhalten:** Der Gewinn ist stark konzentriert. Die zwei profitabelsten
-  Kunden (Madrid, Spanien und San Rafael, USA) bringen rund 326'500 bzw. 236'800,
-  alle weiteren Kunden der Top 5 liegen unter 73'000. Die fünf am wenigsten
+- **Kundenverhalten:** Die beiden profitabelsten Kunden mit Sitz in Madrid
+  (Spanien) und San Rafael (USA) tragen mit rund 326'500 bzw. 236'800
+  überproportional zum Gewinn bei. Der Gewinnbeitrag des drittplatzierten
+  Kunden liegt bereits deutlich tiefer bei rund 72'400.
+  Die fünf am wenigsten
   engagierten Kunden mit Bestellungen liegen zwischen etwa 2'600 und 10'900.
   Zusätzlich haben 24 Kund:innen noch nie bestellt. Sie tauchen im Ranking
   nicht auf, weil es auf einem Inner Join mit den Bestellungen beruht.
